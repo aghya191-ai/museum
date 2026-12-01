@@ -1,0 +1,6 @@
+{
+  "name": "Our Museum",
+  "description": "An interactive 3D romantic memory museum and proposal experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
